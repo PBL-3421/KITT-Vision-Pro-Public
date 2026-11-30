@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>org.projecthologram.KITTMacSpeechBridge</string>
+<key>CFBundleName</key><string>KITT Microphone</string>
+<key>CFBundleExecutable</key><string>KITTMacSpeechBridge</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSMicrophoneUsageDescription</key><string>Use this Mac’s microphone to test talking to KITT in the Vision Pro simulator.</string>
+<key>NSSpeechRecognitionUsageDescription</key><string>Convert your spoken words into the KITT simulator conversation. Apple may process audio on its servers.</string>
+</dict></plist>

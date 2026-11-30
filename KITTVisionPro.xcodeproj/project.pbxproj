@@ -1,0 +1,50 @@
+// !$*UTF8*$!
+{
+archiveVersion = 1;
+classes = {};
+objectVersion = 56;
+objects = {
+000000000000000000000072 = {isa = PBXBuildFile; fileRef = 0000000000000000000000D6; };
+0000000000000000000000D6 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/SimulatorSpeechBridge.swift"; sourceTree = "<group>"; };
+000000000000000000000071 = {isa = PBXBuildFile; fileRef = 0000000000000000000000D5; };
+0000000000000000000000D5 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/SpeechBridgeMessages.swift"; sourceTree = "<group>"; };
+000000000000000000000070 = {isa = PBXBuildFile; fileRef = 0000000000000000000000D4; };
+0000000000000000000000D4 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Console/ConnectionSettingsView.swift"; sourceTree = "<group>"; };
+00000000000000000000006F = {isa = PBXBuildFile; fileRef = 0000000000000000000000D3; };
+0000000000000000000000D3 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/KITTVoicePlayer.swift"; sourceTree = "<group>"; };
+00000000000000000000006E = {isa = PBXBuildFile; fileRef = 0000000000000000000000D2; };
+0000000000000000000000D2 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/OpenClawGateway.swift"; sourceTree = "<group>"; };
+00000000000000000000006D = {isa = PBXBuildFile; fileRef = 0000000000000000000000D1; };
+0000000000000000000000D1 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/ConnectionProfile.swift"; sourceTree = "<group>"; };
+00000000000000000000006C = {isa = PBXBuildFile; fileRef = 0000000000000000000000D0; };
+0000000000000000000000D0 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/VoiceSession.swift"; sourceTree = "<group>"; };
+00000000000000000000006A = {isa = PBXBuildFile; fileRef = 0000000000000000000000CE; };
+0000000000000000000000CE = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Garage/TransAmModel.swift"; sourceTree = "<group>"; };
+000000000000000000000068 = {isa = PBXBuildFile; fileRef = 0000000000000000000000CC; };
+0000000000000000000000CC = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Console/CommandCenterView.swift"; sourceTree = "<group>"; };
+000000000000000000000064 = {isa = PBXBuildFile; fileRef = 0000000000000000000000C8; };
+0000000000000000000000C8 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App/KITTVisionProApp.swift"; sourceTree = "<group>"; };
+000000000000000000000065 = {isa = PBXBuildFile; fileRef = 0000000000000000000000C9; };
+0000000000000000000000C9 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/AppModel.swift"; sourceTree = "<group>"; };
+000000000000000000000066 = {isa = PBXBuildFile; fileRef = 0000000000000000000000CA; };
+0000000000000000000000CA = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Console/ConsoleView.swift"; sourceTree = "<group>"; };
+000000000000000000000067 = {isa = PBXBuildFile; fileRef = 0000000000000000000000CB; };
+0000000000000000000000CB = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Hologram/HologramView.swift"; sourceTree = "<group>"; };
+000000000000000000000001 = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = YES; LastUpgradeCheck = 1600; }; buildConfigurationList = 00000000000000000000000A; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; knownRegions = (en, Base); mainGroup = 000000000000000000000002; productRefGroup = 000000000000000000000004; projectDirPath = ""; projectRoot = ""; targets = (000000000000000000000005); };
+000000000000000000000002 = {isa = PBXGroup; children = (000000000000000000000003, 000000000000000000000004); sourceTree = "<group>"; };
+000000000000000000000003 = {isa = PBXGroup; children = (0000000000000000000000D6, 0000000000000000000000D5, 0000000000000000000000D4, 0000000000000000000000D3, 0000000000000000000000D2, 0000000000000000000000D1, 0000000000000000000000D0, 0000000000000000000000C8, 0000000000000000000000C9, 0000000000000000000000CA, 0000000000000000000000CB, 0000000000000000000000CC, 0000000000000000000000CE); path = KITTVisionPro; sourceTree = "<group>"; };
+000000000000000000000004 = {isa = PBXGroup; children = (000000000000000000000006); name = Products; sourceTree = "<group>"; };
+000000000000000000000006 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KITTVisionPro.app; sourceTree = BUILT_PRODUCTS_DIR; };
+000000000000000000000005 = {isa = PBXNativeTarget; buildConfigurationList = 00000000000000000000000B; buildPhases = (000000000000000000000007, 000000000000000000000008, 000000000000000000000009); buildRules = (); dependencies = (); name = KITTVisionPro; productName = KITTVisionPro; productReference = 000000000000000000000006; productType = "com.apple.product-type.application"; };
+000000000000000000000007 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (000000000000000000000072, 000000000000000000000071, 000000000000000000000070, 00000000000000000000006F, 00000000000000000000006E, 00000000000000000000006D, 00000000000000000000006C, 000000000000000000000064, 000000000000000000000065, 000000000000000000000066, 000000000000000000000067, 000000000000000000000068, 00000000000000000000006A); runOnlyForDeploymentPostprocessing = 0; };
+000000000000000000000008 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+000000000000000000000009 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+00000000000000000000000A = {isa = XCConfigurationList; buildConfigurations = (000000000000000000000014, 000000000000000000000015); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+00000000000000000000000B = {isa = XCConfigurationList; buildConfigurations = (00000000000000000000001E, 00000000000000000000001F); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+000000000000000000000014 = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; SWIFT_VERSION = 5.0; SDKROOT = xros; XROS_DEPLOYMENT_TARGET = 2.0; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+00000000000000000000001E = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_BUNDLE_IDENTIFIER = org.projecthologram.KITTVisionPro; PRODUCT_NAME = "$(TARGET_NAME)"; INFOPLIST_FILE = KITTVisionPro/Resources/Info.plist; GENERATE_INFOPLIST_FILE = YES; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 0.1.0; CODE_SIGN_STYLE = Automatic; SUPPORTED_PLATFORMS = "xros xrsimulator"; TARGETED_DEVICE_FAMILY = 7; SWIFT_EMIT_LOC_STRINGS = YES; ENABLE_PREVIEWS = YES; }; name = Debug; };
+000000000000000000000015 = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; SWIFT_VERSION = 5.0; SDKROOT = xros; XROS_DEPLOYMENT_TARGET = 2.0; SWIFT_OPTIMIZATION_LEVEL = "-O"; }; name = Release; };
+00000000000000000000001F = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_BUNDLE_IDENTIFIER = org.projecthologram.KITTVisionPro; PRODUCT_NAME = "$(TARGET_NAME)"; INFOPLIST_FILE = KITTVisionPro/Resources/Info.plist; GENERATE_INFOPLIST_FILE = YES; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 0.1.0; CODE_SIGN_STYLE = Automatic; SUPPORTED_PLATFORMS = "xros xrsimulator"; TARGETED_DEVICE_FAMILY = 7; SWIFT_EMIT_LOC_STRINGS = YES; ENABLE_PREVIEWS = YES; }; name = Release; };
+};
+rootObject = 000000000000000000000001;
+}

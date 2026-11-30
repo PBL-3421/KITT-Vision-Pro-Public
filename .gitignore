@@ -1,0 +1,22 @@
+# Xcode / Swift
+.DS_Store
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.build/
+.swiftpm/
+*.ipa
+*.dSYM
+*.dSYM.zip
+# Local settings and secrets
+.env
+.env.*
+*.xcuserdatad/
+
+# Optional local media and signing material
+*.usdz
+*.wav
+*.xcarchive
+*.mobileprovision
+*.p12

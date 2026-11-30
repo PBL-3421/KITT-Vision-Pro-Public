@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>NSMicrophoneUsageDescription</key><string>KITT listens while you speak so your words can appear in your conversation.</string>
+<key>NSSpeechRecognitionUsageDescription</key><string>Convert your speech to conversation text using Apple speech recognition, which may process audio on Apple servers.</string>
+<key>CFBundleDisplayName</key><string>KITT Vision Pro</string>
+<key>UIApplicationSceneManifest</key><dict>
+<key>UIApplicationSupportsMultipleScenes</key><true/>
+<key>UISceneConfigurations</key><dict/>
+</dict>
+</dict></plist>
